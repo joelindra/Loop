@@ -1,0 +1,91 @@
+[
+  {
+    "id": "orchestrator",
+    "label": "LOOP",
+    "skill": "agents/core/loop-orchestrator/SKILL.md"
+  },
+  {
+    "id": "intent",
+    "label": "Intent",
+    "skill": "agents/core/loop-intent/SKILL.md"
+  },
+  {
+    "id": "discovery",
+    "label": "Discovery",
+    "skill": "agents/core/loop-discovery/SKILL.md"
+  },
+  {
+    "id": "compatibility",
+    "label": "Compatibility",
+    "skill": "agents/core/loop-compatibility/SKILL.md"
+  },
+  {
+    "id": "negotiation",
+    "label": "Negotiation",
+    "skill": "agents/core/loop-negotiation/SKILL.md"
+  },
+  {
+    "id": "recovery",
+    "label": "Recovery",
+    "skill": "agents/core/loop-recovery/SKILL.md"
+  },
+  {
+    "id": "explanation",
+    "label": "Explanation",
+    "skill": "agents/core/loop-explanation/SKILL.md"
+  },
+  {
+    "id": "campusswap",
+    "label": "CampusSwap",
+    "skill": "agents/communities/loop-campusswap/SKILL.md",
+    "port": 5181
+  },
+  {
+    "id": "gearcircle",
+    "label": "GearCircle",
+    "skill": "agents/communities/loop-gearcircle/SKILL.md",
+    "port": 5182
+  },
+  {
+    "id": "soundhub",
+    "label": "SoundHub",
+    "skill": "agents/communities/loop-soundhub/SKILL.md",
+    "port": 5183
+  },
+  {
+    "id": "bookshare",
+    "label": "BookShare",
+    "skill": "agents/communities/loop-bookshare/SKILL.md",
+    "port": 5184
+  },
+  {
+    "id": "stride",
+    "label": "Stride",
+    "skill": "agents/communities/loop-stride/SKILL.md",
+    "port": 5185
+  },
+  {
+    "id": "musicroom",
+    "label": "MusicRoom",
+    "skill": "agents/communities/loop-musicroom/SKILL.md",
+    "port": 5186
+  },
+  {
+    "id": "trailswap",
+    "label": "TrailSwap",
+    "skill": "agents/communities/loop-trailswap/SKILL.md",
+    "port": 5187
+  },
+  {
+    "id": "studykit",
+    "label": "StudyKit",
+    "skill": "agents/communities/loop-studykit/SKILL.md",
+    "port": 5188
+  },
+  {
+    "id": "bikeclub",
+    "label": "BikeClub",
+    "skill": "agents/communities/loop-bikeclub/SKILL.md",
+    "port": 5189
+  }
+]
